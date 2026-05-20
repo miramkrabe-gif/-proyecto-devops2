@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Portal Web de actividad de cierre del módulo </title>
+
+<style>
+/* --- ESTILOS GENERALES --- */
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-image: url('https://picsum.photos/1200/800');
+background-size: cover;
+background-position: center;
+color: white;
+}
+
+header {
+background-color: rgba(0, 0, 0, 0.6);
+text-align: center;
+padding: 20px;
+}
+
+nav {
+background-color: rgba(0, 0, 0, 0.7);
+text-align: center;
+padding: 10px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: #ffd700;
+}
+
+section {
+padding: 60px 20px;
+background-color: rgba(0, 0, 0, 0.5);
+margin: 20px;
+border-radius: 10px;
+}
+
+h2 {
+color: #ffd700;
+}
+
+footer {
+text-align: center;
+background-color: rgba(0, 0, 0, 0.6);
+padding: 15px;
+font-size: 14px;
+}
+
+/* --- ASISTENTE VIRTUAL --- */
+#asistente {
+position: fixed;
+bottom: 20px;
+right: 20px;
+width: 300px;
+background-color: rgba(0, 0, 0, 0.85);
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.5);
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+
+#chatbox {
+flex: 1;
+padding: 10px;
+overflow-y: auto;
+height: 250px;
+font-size: 14px;
+}
+
+#userInput {
+border: none;
+padding: 10px;
+width: 75%;
+}
+
+#sendBtn {
+background-color: #4CAF50;
+color: white;
+border: none;
+padding: 10px;
+cursor: pointer;
+width: 25%;
+}
+
+#sendBtn:hover {
+background-color: #45a049;
+}
+
+.msg-user {
+text-align: right;
+color: #ffd700;
+}
+
+.msg-bot {
+text-align: left;
+color: #ffffff;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+<h1>Bienvenido a Mi Portal Web</h1>
+<p>Tu espacio de información y servicios</p>
+</header>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav>
