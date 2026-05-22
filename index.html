@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <meta charsert="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport"
+			content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Gerlatiiii</title>
+        <link rel="stylesheet"  type="text/css"  href="test.css">
+    </head>
+    <body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+
+
+<section class="gelarti-preparaciones">
+
+    
+    <div class="gelarti-topbar">
+
+        <div class="gelarti-logo">
+            <h2>☕Gelarti</h2>
+        </div>
+
+        <p class="gelarti-location">
+            Marca orgullosamente Dominicana
+        </p>
+
+
+<div class="gelarti-icons">
+
+    
+    <div class="circle-icon">
+        <i class="fa-solid fa-location-dot"></i>
+    </div>
+
+   
+    <div class="circle-icon" id="openCart">
+
+        <i class="fa-solid fa-bag-shopping"></i>
+
+        <span class="cart-count" id="cartCount">0</span>
+
+    </div>
+
+   
+
+<div class="circle-icon" id="openMenu">
+
+    <i class="fa-solid fa-bars"></i>
+
+</div>
+
+</div>
+
+
+
+
+<div class="gelarti-cart" id="gelartiCart">
+
+    <div class="cart-header">
+
+        <h2>Tu pedido</h2>
+
+        <i class="fa-solid fa-xmark" id="closeCart"></i>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+        <p class="empty-cart">
+            Tu carrito está vacío
+        </p>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <h3>
+            Total:
+            <span id="cartTotal">$0</span>
+        </h3>
+
+        <button class="checkout-btn">
+            Comprar ahora
+        </button>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="gelarti-menu" id="gelartiMenu">
+
+        <div class="close-menu" id="closeMenu">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+
+        <a href="index.html">Inicio</a>
+        <a href="index3.html">Servicios</a>
+        <a href="index4.html">Conócenos</a>
+        <a href="index5.html">Contactos</a>
+
+    </div>
+
+
+   
+    <div class="gelarti-content">
+
+        <h1>Gelarti</h1>
+
+        <p class="gelarti-description">
+            Donde cada sabor cuenta una historia.
+        </p>
+
+
+      
+
+        <div class="gelarti-categories">
+
+            <span>BEBIDAS</span>
+            <span>CÓCTELES</span>
+            <span>DESAYUNOS</span>
+            <span>POSTRES</span>
+            <span>TORTAS</span>
+
+        </div>
+
+
+       
+
+        <div class="gelarti-products">
+
+            <button class="arrow left">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="gelarti-card">
+
+                <img src="choco-removebg-preview.png">
+
+                <div class="card-info">
+                    <h4>CHOCOLATIER</h4>
+                    <a href="#">CONOCE MÁS</a>
+                </div>
+
+            </div>
+
+            <div class="gelarti-card">
+
+                <img src="bakd-removebg-preview.png">
+
+                <div class="card-info">
+                    <h4>BAKED ALASKA</h4>
+                    <a href="#">CONOCE MÁS</a>
+                </div>
+
+            </div>
+
+            <div class="gelarti-card">
+
+                <img src="affo-removebg-preview.png">
+
+                <div class="card-info">
+                    <h4>AFFOGATO</h4>
+                    <a href="#">CONOCE MÁS</a>
+                </div>
+
+            </div>
+
+            <button class="arrow right">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script src="test.js"></script>
+
+
+
+<section class="gelarti-menu-section">
+
+    <div class="menu-title">
+
+        <h2>Nuestro Menú</h2>
+
+        <p>
+            Personaliza tus bebidas favoritas y agrégalas al carrito.
+        </p>
+
+    </div>
+
+
+    <div class="menu-grid">
+
+
+        <div class="menu-card">
+
+            <img src="frappe.jpg" alt="Frappé">
+
+            <div class="menu-info">
+
+                <h3>Frappé de Chocolate</h3>
+
+                <p class="base-price">
+                    Desde $250
+                </p>
+
+                <p class="product-information">
+                    Bebida cremosa y refrescante preparada con chocolate premium, hielo triturado y crema batida.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="250">
+                        Pequeño - $250
+                    </option>
+
+                    <option value="320">
+                        Mediano - $320
+                    </option>
+
+                    <option value="390">
+                        Grande - $390
+                    </option>
+
+                </select>
+
+                <label>Toppings</label>
+
+                <div class="extras">
+
+                    <label>
+                        <input type="checkbox" value="50">
+                        Oreo (+$50)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="40">
+                        Chispas (+$40)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="60">
+                        Nutella (+$60)
+                    </label>
+
+                </div>
+
+               <button
+class="add-menu-cart"
+data-product="Frappé de chocolate">
+
+    Agregar
+
+</button>
+
+            </div>
+
+        </div>
+
+
+
+       
+
+        <div class="menu-card">
+
+            <img src="vainillalatte.jpg" alt="Café">
+
+            <div class="menu-info">
+
+                <h3>Latte Vainilla</h3>
+
+                <p class="base-price">
+                    Desde $180
+                </p>
+
+                <p class="product-information">
+Café espresso suave mezclado con leche espumosa y un delicado toque de vainilla.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="180">
+                        Pequeño - $180
+                    </option>
+
+                    <option value="240">
+                        Mediano - $240
+                    </option>
+
+                    <option value="300">
+                        Grande - $300
+                    </option>
+
+                </select>
+
+                <label>Extras</label>
+
+                <div class="extras">
+
+                    <label>
+                        <input type="checkbox" value="35">
+                        Caramelo (+$35)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="45">
+                        Crema batida (+$45)
+                    </label>
+
+                </div>
+<button
+class="add-menu-cart"
+data-product="Latte vainilla">
+
+    Agregar
+
+</button>
+
+            </div>
+
+        </div>
+
+
+
+    
+
+        <div class="menu-card">
+
+            <img src="milkshake.jpg">
+
+            <div class="menu-info">
+
+                <h3>Milkshake Fresa</h3>
+
+                <p class="base-price">
+                    Desde $220
+                </p>
+
+                <p class="product-information">
+Batido artesanal de fresas naturales con textura cremosa y sabor dulce refrescante.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="220">
+                        Pequeño - $220
+                    </option>
+
+                    <option value="280">
+                        Mediano - $280
+                    </option>
+
+                    <option value="340">
+                        Grande - $340
+                    </option>
+
+                </select>
+
+                <label>Extras</label>
+
+                <div class="extras">
+
+                    <label>
+                        <input type="checkbox" value="40">
+                        Oreo (+$40)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="50">
+                        Fresas (+$50)
+                    </label>
+
+                </div>
+
+                <button
+class="add-menu-cart"
+data-product="Milkshake fresas">
+
+    Agregar
+
+</button>
+
+            </div>
+
+        </div>
+
+
+
+        
+
+        <div class="menu-card">
+
+            <img src="waffle.jpg">
+
+            <div class="menu-info">
+
+                <h3>Waffle Supreme</h3>
+
+                <p class="base-price">
+                    Desde $300
+                </p>
+
+                <p class="product-information">
+Waffle recién hecho acompañado de toppings dulces y salsas especiales de la casa.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="300">
+                        Normal - $300
+                    </option>
+
+                    <option value="380">
+                        Grande - $380
+                    </option>
+
+                </select>
+
+                <label>Toppings</label>
+
+                <div class="extras">
+
+                    <label>
+                        <input type="checkbox" value="60">
+                        Nutella (+$60)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="45">
+                        Marshmallow (+$45)
+                    </label>
+
+                </div>
+
+                <button
+class="add-menu-cart"
+data-product="Waffle Supreme">
+
+    Agregar
+
+</button>
+
+            </div>
+
+        </div>
+
+
+
+        
+        <div class="menu-card">
+
+            <img src="cookiez.jpg">
+
+            <div class="menu-info">
+
+                <h3>Cookies & Cream</h3>
+
+                <p class="base-price">
+                    Desde $260
+                </p>
+
+                <p class="product-information">
+Deliciosas galletas con galletas trituradas, crema suave y un toque de chocolate.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="300">
+                        Normal - $300
+                    </option>
+
+                    <option value="380">
+                        Grande - $380
+                    </option>
+
+                </select>
+<button
+class="add-menu-cart"
+data-product="Cookies & Cream">
+
+    Agregar
+
+</button>
+            </div>
+
+        </div>
+
+
+
+     
+
+        <div class="menu-card">
+
+            <img src="oreo.jpg">
+
+            <div class="menu-info">
+
+                <h3>Oreo Blast</h3>
+
+                <p class="base-price">
+                    Desde $290
+                </p>
+
+                <p class="product-information">
+Bebida fría preparada con Oreo, helado cremoso y abundante crema batida.
+                </p>
+
+                <label>Tamaño</label>
+
+                <select class="size-option">
+
+                    <option value="300">
+                        Normal - $300
+                    </option>
+
+                    <option value="380">
+                        Grande - $380
+                    </option>
+
+                </select>
+
+                <button
+class="add-menu-cart"
+data-product="Oreo Blast">
+
+    Agregar
+
+</button>
+
+            </div>
+
+        </div>
+        
+
+<div class="menu-card">
+
+    <img src="pancake.jpg">
+
+    <div class="menu-info">
+
+        <h3>Pancakes Supreme</h3>
+
+        <p class="base-price">
+            Desde $350
+        </p>
+
+        <p class="product-information">
+Esponjosos pancakes servidos con frutas frescas, miel y toppings dulces.
+                </p>
+
+        <label>Extras</label>
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" value="50">
+                Nutella (+$50)
+            </label>
+
+            <label>
+                <input type="checkbox" value="40">
+                Fresas (+$40)
+            </label>
+
+        </div>
+
+        <button
+class="add-menu-cart"
+data-product="Pancakes Supreme">
+
+    Agregar
+
+</button>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="menu-card">
+
+    <img src="tosta.jpg">
+
+    <div class="menu-info">
+
+        <h3>Tostadas Francesas</h3>
+
+        <p class="base-price">
+            Desde $320
+        </p>
+
+        <p class="product-information">
+Pan caramelizado al estilo francés acompañado de frutas y sirope artesanal.
+                </p>
+
+        <label>Extras</label>
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" value="35">
+                Miel (+$35)
+            </label>
+
+            <label>
+                <input type="checkbox" value="45">
+                Helado (+$45)
+            </label>
+
+        </div>
+
+       <button
+class="add-menu-cart"
+data-product="Tostadas Francesas">
+
+    Agregar
+
+</button>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="menu-card">
+
+    <img src="mojito.jpg">
+
+    <div class="menu-info">
+
+        <h3>Mojito Tropical</h3>
+
+        <p class="base-price">
+            Desde $420
+        </p>
+
+    <p class="product-information">
+Cóctel refrescante con frutas tropicales, menta fresca y un toque cítrico.
+                </p>
+
+        <label>Tamaño</label>
+
+        <select class="size-option">
+
+            <option value="420">
+                Normal - $420
+            </option>
+
+            <option value="520">
+                Grande - $520
+            </option>
+
+        </select>
+
+        <button
+class="add-menu-cart"
+data-product="Mojito Tropical">
+
+    Agregar
+
+</button>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="menu-card">
+
+    <img src="piña.jpg">
+
+    <div class="menu-info">
+
+        <h3>Piña Colada</h3>
+
+        <p class="base-price">
+            Desde $450
+        </p>
+
+        <p class="product-information">
+Bebida tropical cremosa preparada con piña natural y crema de coco.
+                </p>
+
+        <label>Extras</label>
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" value="60">
+                Coco extra (+$60)
+            </label>
+
+            <label>
+                <input type="checkbox" value="40">
+                Piña extra (+$40)
+            </label>
+
+        </div>
+
+       <button
+class="add-menu-cart"
+data-product="Piña Colada">
+
+    Agregar
+
+</button>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="menu-card">
+
+    <img src="burger.jpg">
+
+    <div class="menu-info">
+
+        <h3>Gelarti Burger</h3>
+
+        <p class="base-price">
+            Desde $550
+        </p>
+
+    <p class="product-information">
+Hamburguesa artesanal con carne jugosa, queso derretido y pan brioche suave.
+                </p>
+
+        <label>Complementos</label>
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" value="70">
+                Papas (+$70)
+            </label>
+
+            <label>
+                <input type="checkbox" value="90">
+                Tocino (+$90)
+            </label>
+
+        </div>
+
+        <button
+class="add-menu-cart"
+data-product="Gelarti Burger">
+
+    Agregar
+
+</button>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="menu-card">
+
+    <img src="pasta.jpg">
+
+    <div class="menu-info">
+
+        <h3>Pasta Alfredo</h3>
+
+        <p class="base-price">
+            Desde $620
+        </p>
+<p class="product-information">Pasta cremosa en salsa Alfredo preparada con queso parmesano y especias italianas.
+</p>
+
+        <label>Extras</label>
+
+        <div class="extras">
+
+            <label>
+                <input type="checkbox" value="80">
+                Pollo (+$80)
+            </label>
+
+            <label>
+                <input type="checkbox" value="100">
+                Camarones (+$100)
+            </label>
+
+        </div>
+
+        <button
+class="add-menu-cart"
+data-product="Pasta-Alfredo">
+
+    Agregar
+
+    </button>
+
+    </div> 
+
+</div> 
+
+</div> 
+
+</section> 
+
+<footer class="gelarti-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+
+            <h2>Gelarti</h2>
+
+            <p>
+                Sabores artesanales orgullosamente dominicanos.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Explorar</h3>
+
+            <a href="#">Inicio</a>
+            <a href="#">Menú</a>
+            <a href="#">Conócenos</a>
+            <a href="#">Contacto</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contacto</h3>
+
+            <p>
+                Santo Domingo
+            </p>
+
+            <p>
+                 +1 809-000-0000
+            </p>
+
+            <p>
+                gelarti@gmail.com
+            </p>
+
+        </div>
+
+
+        <div class="footer-social">
+
+            <h3>Síguenos</h3>
+
+            <div class="social-icons">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <i class="fa-brands fa-facebook-f"></i>
+
+                <i class="fa-brands fa-tiktok"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 Gelarti — San benito proyecto :p 
+
+    </div>
+
+</footer>
+
+    </body>
+</html>

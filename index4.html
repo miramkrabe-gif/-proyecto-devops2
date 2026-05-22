@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- FUENTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="test2.css">
+
+    <title>Sobre Nosotros | Gelarti</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background:#f8f5f2;
+            color:#333;
+            line-height:1.8;
+        }
+
+        /* ICONOS ARRIBA */
+
+        .gelarti-icons{
+            position:fixed;
+            top:20px;
+            right:30px;
+
+            display:flex;
+            gap:15px;
+
+            z-index:9999;
+        }
+
+        .circle-icon{
+            width:55px;
+            height:55px;
+
+            border-radius:50%;
+            background:white;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+            cursor:pointer;
+
+            position:relative;
+
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .circle-icon i{
+            color:#c2185b;
+            font-size:22px;
+        }
+
+        .cart-count{
+            position:absolute;
+
+            top:-5px;
+            right:-5px;
+
+            width:22px;
+            height:22px;
+
+            border-radius:50%;
+
+            background:#c2185b;
+            color:white;
+
+            font-size:12px;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+        /* MENU */
+
+        .gelarti-menu{
+            position:fixed;
+
+            top:0;
+            right:-320px;
+
+            width:300px;
+            height:100vh;
+
+            background:white;
+
+            padding:100px 40px;
+
+            display:flex;
+            flex-direction:column;
+
+            gap:30px;
+
+            transition:0.4s;
+
+            z-index:99999;
+
+            box-shadow:-5px 0 20px rgba(0,0,0,0.1);
+        }
+
+        .gelarti-menu.active{
+            right:0;
+        }
+
+        .gelarti-menu a{
+            text-decoration:none;
+            color:#c2185b;
+            font-size:28px;
+            font-weight:500;
+        }
+
+        .close-menu{
+            position:absolute;
+
+            top:20px;
+            right:25px;
+
+            font-size:35px;
+            color:#c2185b;
+
+            cursor:pointer;
+        }
+
+        /* HEADER */
+
+        header{
+            height:420px;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            text-align:center;
+
+            color:white;
+
+            padding:20px;
+        }
+
+        .header-content{
+            max-width:800px;
+        }
+
+        header h1{
+            font-size:4rem;
+            margin-bottom:15px;
+            font-weight:700;
+        }
+
+        header p{
+            font-size:1.3rem;
+            font-weight:300;
+        }
+
+        /* MAIN */
+
+        main{
+            max-width:1200px;
+            margin:auto;
+            padding:70px 25px;
+        }
+
+        .container{
+            background:white;
+
+            padding:60px;
+
+            border-radius:25px;
+
+            box-shadow:0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        h2{
+            color:#c2185b;
+            font-size:2.3rem;
+            margin-bottom:25px;
+        }
+
+        h3{
+            color:#c2185b;
+            margin-bottom:15px;
+            font-size:1.5rem;
+        }
+
+        p{
+            margin-bottom:22px;
+            font-size:1.05rem;
+        }
+
+        .section{
+            margin-bottom:60px;
+        }
+
+        .grid{
+            display:grid;
+
+            grid-template-columns:
+            repeat(auto-fit, minmax(250px,1fr));
+
+            gap:25px;
+            margin-top:35px;
+        }
+
+        .card{
+            background:#f4ece6;
+
+            padding:30px;
+
+            border-radius:18px;
+
+            transition:0.3s;
+
+            border-left:5px solid #de79a1;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            background:#efe3d9;
+        }
+
+        .card p{
+            margin:0;
+        }
+
+        ul{
+            margin-top:20px;
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:12px;
+            font-size:1.05rem;
+        }
+
+        .highlight{
+            background:#c2185b;
+            color:white;
+
+            padding:35px;
+
+            border-radius:20px;
+            margin-top:30px;
+        }
+
+        .highlight h2{
+            color:white;
+        }
+
+        footer{
+            background:#c2185b;
+
+            color:white;
+
+            text-align:center;
+
+            padding:25px;
+
+            margin-top:50px;
+
+            font-size:0.95rem;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            header{
+                height:320px;
+            }
+
+            header h1{
+                font-size:2.5rem;
+            }
+
+            header p{
+                font-size:1rem;
+            }
+
+            .container{
+                padding:35px;
+            }
+
+            h2{
+                font-size:1.8rem;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ICONOS -->
+
+    <div class="gelarti-icons">
+
+        <div class="circle-icon">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <div class="circle-icon">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span class="cart-count">0</span>
+
+        </div>
+
+        <div class="circle-icon" id="openMenu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </div>
+
+
+    <!-- MENU -->
+
+    <div class="gelarti-menu" id="gelartiMenu">
+
+        <div class="close-menu" id="closeMenu">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+
+        <a href="index.html">Inicio</a>
+
+        <a href="index3.html">Servicios</a>
+
+        <a href="index4.html">Conócenos</a>
+
+        <a href="index5.html">Contactos</a>
+
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>Gelarti</h1>
+
+            <p>
+                Café artesanal dominicano lleno de sabor,
+                creatividad y experiencias memorables.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO -->
+
+    <main>
+
+        <div class="container">
+
+            <section class="section">
+
+<h2>☕ Nuestra Historia</h2>
+
+                <p>
+                    Gelarti Café es una marca orgullosamente dominicana creada con la pasión de compartir sabores auténticos, experiencias memorables y productos artesanales elaborados con dedicación y creatividad. Inspirados en la calidez y alegría de la cultura dominicana.
+                </p>
+
+                <p>
+                    Desde nuestros inicios, nos propusimos crear mucho más que una cafetería. Queríamos construir un espacio moderno, acogedor y familiar donde las personas pudieran disfrutar de bebidas cuidadosamente preparadas, postres irresistibles y un ambiente perfecto para relajarse, estudiar, trabajar o compartir con amigos y familiares.
+                </p>
+
+                <p>
+                    Cada producto de Gelarti Café es preparado con ingredientes seleccionados de alta calidad, recetas artesanales y atención a cada detalle. Nuestro compromiso es ofrecer sabores únicos que transmitan frescura, creatividad y ese toque especial que nos representa como marca.
+                </p>
+
+                <p>
+                    Creemos que el café tiene el poder de unir personas, crear conversaciones y acompañar los mejores momentos del día. Por eso, trabajamos constantemente para innovar en nuestro menú y brindar experiencias que combinen tradición, modernidad y el auténtico sabor dominicano.
+                </p>
+
+            </section>
+
+            <!-- DIFERENCIA -->
+
+            <section class="section">
+
+                <h2>🌍 ¿Qué nos hace diferentes?</h2>
+
+                <div class="grid">
+
+                    <div class="card">
+                        <h3>☕ Café Artesanal</h3>
+                        <p>Bebidas preparadas al momento con pasión y calidad.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🍰 Postres Frescos</h3>
+                        <p>Postres elaborados diariamente con recetas irresistibles.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🌿 Ingredientes Premium</h3>
+                        <p>Seleccionamos cuidadosamente cada ingrediente.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>💻 Espacios Cómodos</h3>
+                        <p>Áreas ideales para trabajar, estudiar o relajarte.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎵 Ambiente Moderno</h3>
+                        <p>Un lugar tranquilo, acogedor y lleno de buena energía.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>💛 Atención Cercana</h3>
+                        <p>Brindamos un trato amable y personalizado.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MISIÓN VISIÓN -->
+
+            <section class="section">
+
+                <div class="grid">
+
+                    <div class="card">
+
+                        <h3>Nuestra Misión</h3>
+
+                        <p>
+                            Brindar productos de excelente calidad y crear experiencias únicas mediante sabores artesanales, atención cálida y un ambiente acogedor que permita a nuestros clientes disfrutar momentos especiales en cada visita.
+                        </p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <h3>Nuestra Visión</h3>
+
+                        <p>
+                            Ser reconocidos como una de las cafeterías favoritas en República Dominicana gracias a nuestra innovación, calidad, creatividad y compromiso con la satisfacción de nuestros clientes.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- VALORES -->
+
+            <section class="section">
+
+                <h2>Nuestros Valores</h2>
+
+                <div class="grid">
+
+                    <div class="card">
+                        <h3>Calidad</h3>
+                        <p>Productos frescos y preparados cuidadosamente.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Atención</h3>
+                        <p>Un trato amable y cercano para cada cliente.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Creatividad</h3>
+                        <p>Innovamos constantemente en sabores y experiencias.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Responsabilidad</h3>
+                        <p>Altos estándares de higiene y compromiso.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Pasión</h3>
+                        <p>Amamos el café y todo lo que representa.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- AMBIENTE -->
+
+            <section class="section">
+
+                <h2>Nuestro Ambiente</h2>
+
+                <p>
+                    Gelarti Café fue diseñado para ser un lugar donde las personas puedan sentirse cómodas y relajadas. Nuestro espacio combina decoración moderna, iluminación cálida y un ambiente tranquilo ideal para:
+                </p>
+
+                <ul>
+                    <li>Reuniones con amigos</li>
+                    <li>Tardes de estudio</li>
+                    <li>Trabajo remoto</li>
+                    <li>Celebraciones pequeñas</li>
+                    <li>Momentos de descanso</li>
+                </ul>
+
+                <p>
+                    Queremos que cada cliente sienta que Gelarti Café es su lugar favorito para desconectarse y disfrutar.
+                </p>
+
+            </section>
+
+            <!-- COMPROMISO -->
+
+            <section class="highlight">
+
+                <h2>Nuestro Compromiso</h2>
+
+                <p>
+                    Nos comprometemos a seguir creciendo, innovando y ofreciendo lo mejor a nuestros clientes. Cada taza de café, cada postre y cada detalle reflejan nuestro esfuerzo por brindar experiencias memorables y auténticas.
+                </p>
+
+                <p>
+                    Porque en Gelarti Café, cada sabor cuenta una historia.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Gelarti | Todos los derechos reservados
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT MENU -->
+
+    <script>
+
+        const openMenu =
+        document.getElementById("openMenu");
+
+        const closeMenu =
+        document.getElementById("closeMenu");
+
+        const gelartiMenu =
+        document.getElementById("gelartiMenu");
+
+
+        openMenu.addEventListener("click", () => {
+
+            gelartiMenu.classList.add("active");
+
+        });
+
+
+        closeMenu.addEventListener("click", () => {
+
+            gelartiMenu.classList.remove("active");
+
+        });
+
+    </script>
+
+</body>
+</html>
